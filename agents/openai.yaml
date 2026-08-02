@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report to Video"
+  short_description: "Turn reports or slides into narrated video"
+  default_prompt: "Use $report-to-video to turn my report or PPT into a narrated short video."
